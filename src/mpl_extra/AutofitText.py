@@ -306,7 +306,7 @@ class AutofitText(mtext.Text):
         """Split a hybrid sentence with some CJK characters into a list of words,
         keeping the English words not to be broken.
         """
-        regex = r"[\u4e00-\ufaff]|[0-9]+|[a-zA-Z]+\'*[a-z]*"
+        regex = r"[\u4e00-\ufaff]|[0-9]+(?:\.[0-9]+)?%?|[a-zA-Z]+\'*[a-z]*"
         matches = re.findall(regex, txt, re.UNICODE)
         return matches
     
